@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="390" viewBox="0 0 560 390">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c2d2d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2b4c6f"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="559" height="389" fill="#fbfaf7" stroke="#b8b2a6" stroke-width="1"/>
+  <path d="M 273.6,348.5 L 264.0,336.3 L 262.4,317.5 L 263.2,294.2 L 272.0,269.8 L 300.8,255.4 L 315.2,242.1 L 336.8,225.5 L 351.2,228.8 L 375.9,236.6 L 407.9,248.7 L 431.9,247.6 L 449.5,254.3 L 468.7,266.5 L 494.3,275.3 L 519.9,269.8 L 519.9,375.1 L 273.6,375.1 Z" fill="#e7eff4" stroke="none"/>
+  <path d="M 273.6,348.5 L 264.0,336.3 L 262.4,317.5 L 263.2,294.2 L 272.0,269.8 L 300.8,255.4 L 315.2,242.1 L 336.8,225.5 L 351.2,228.8 L 375.9,236.6 L 407.9,248.7 L 431.9,247.6 L 449.5,254.3 L 468.7,266.5 L 494.3,275.3 L 519.9,269.8" fill="none" stroke="#8aa8be" stroke-width="1.3"/>
+  <path d="M 77.7,280.9 L 112.1,253.2 L 135.3,219.9 L 108.1,173.4 L 69.7,153.4 L 40.1,120.2" fill="none" stroke="#9db9cc" stroke-width="1.0" opacity="0.85"/>
+  <path d="M 184.1,48.2 L 152.1,75.9 L 120.1,82.5 L 103.3,80.3 L 60.1,81.4" fill="none" stroke="#9db9cc" stroke-width="1.0" opacity="0.85"/>
+  <path d="M 197.6,297.5 L 208.0,263.2 L 256.0,258.7 L 278.4,262.0" fill="none" stroke="#9db9cc" stroke-width="1.0" opacity="0.85"/>
+  <path d="M 405.5,26.0 L 410.3,72.5 L 397.5,114.7 L 403.9,181.1 L 390.3,211.1 L 407.9,247.6" fill="none" stroke="#9db9cc" stroke-width="1.0" opacity="0.85"/>
+  <text x="407.9" y="314.1" font-family="Libertinus Serif, Georgia, serif" font-size="11" font-style="italic" fill="#5b7c93" text-anchor="middle" letter-spacing="2">MER MÉDITERRANÉE</text>
+  <ellipse cx="178.5" cy="251.0" rx="34" ry="20" fill="#7c2d2d" opacity="0.08" stroke="#7c2d2d" stroke-width="0.6" stroke-dasharray="3,2"/>
+  <text x="146.5" y="280.0" font-family="Libertinus Serif, Georgia, serif" font-size="8.8" font-style="italic" fill="#7c2d2d" text-anchor="middle">Lauragais</text>
+  <circle cx="251.6" cy="319.9" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="242.6" y="322.9" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="end">Perpignan</text>
+  <text x="242.6" y="333.4" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="end">naissance (1907)</text>
+  <circle cx="330.1" cy="218.7" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="330.1" y="199.7" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="middle">Montpellier</text>
+  <text x="330.1" y="210.2" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="middle">collège &amp; lycée</text>
+  <circle cx="135.6" cy="219.5" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="126.6" y="215.5" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="end">Toulouse</text>
+  <text x="126.6" y="226.0" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="end">droit &amp; barreau (1926–1932)</text>
+  <circle cx="176.4" cy="251.2" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="164.4" y="255.2" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="end">Castelnaudary</text>
+  <text x="164.4" y="265.7" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="end">garnison (1928) · obsèques (1948)</text>
+  <circle cx="182.9" cy="262.0" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="188.9" y="277.0" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Fortanier</text>
+  <text x="188.9" y="286.5" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">(Villasavary)</text>
+  <circle cx="208.0" cy="262.8" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="217.0" y="260.8" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Carcassonne</text>
+  <circle cx="199.3" cy="219.4" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="207.3" y="222.4" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Castres</text>
+  <text x="207.3" y="231.9" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">origine paternelle</text>
+  <circle cx="277.6" cy="181.1" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="269.6" y="180.1" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="end">Camp du Larzac</text>
+  <text x="269.6" y="189.6" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="end">manœuvres (1928)</text>
+  <circle cx="103.6" cy="79.3" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="111.6" y="76.3" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Saint-Cyprien</text>
+  <text x="111.6" y="85.8" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">chez Beaumont · Commarque (1929)</text>
+  <circle cx="482.5" cy="194.1" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="474.5" y="190.1" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="end">Manosque</text>
+  <text x="474.5" y="199.6" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="end">Yvette &amp; Max d’Herbès</text>
+  <circle cx="449.5" cy="253.6" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="457.5" y="257.6" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Marseille</text>
+  <circle cx="312.0" cy="236.7" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="320.0" y="247.7" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Bouzigues</text>
+  <text x="320.0" y="257.2" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">tournée A.F. (1931)</text>
+  <text x="16" y="22" font-family="Libertinus Serif, Georgia, serif" font-size="11.5" font-weight="bold" fill="#222">LE MIDI DE JEAN RAMIÈRE DE FORTANIER (1907–1933)</text>
+  <g transform="translate(536,34)" font-family="Libertinus Serif, Georgia, serif" fill="#4a4640">
+    <line x1="0" y1="16" x2="0" y2="-10" stroke="#4a4640" stroke-width="1"/>
+    <polygon points="0,-13 -3.5,-4 0,-6.5 3.5,-4" fill="#4a4640"/>
+    <text x="0" y="-16" text-anchor="middle" font-size="9" font-weight="bold">N</text>
+  </g>
+  <g font-family="Libertinus Serif, Georgia, serif" font-size="9" fill="#4a4640">
+    <line x1="18.0" y1="372.0" x2="117.6" y2="372.0" stroke="#4a4640" stroke-width="1.3"/>
+    <line x1="18.0" y1="369.0" x2="18.0" y2="375.0" stroke="#4a4640" stroke-width="1.1"/>
+    <line x1="67.8" y1="370.0" x2="67.8" y2="374.0" stroke="#4a4640" stroke-width="0.9"/>
+    <line x1="117.6" y1="369.0" x2="117.6" y2="375.0" stroke="#4a4640" stroke-width="1.1"/>
+    <text x="18.0" y="367.0" text-anchor="middle">0</text>
+    <text x="117.6" y="367.0" text-anchor="middle">100 km</text>
+  </g>
+</svg>

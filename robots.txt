@@ -1,0 +1,5 @@
+# Tout le site est ouvert à tous les robots, y compris ceux des modèles de langue.
+User-agent: *
+Allow: /
+
+Sitemap: https://jean.ramiere.fr/sitemap.xml

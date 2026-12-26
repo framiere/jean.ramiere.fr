@@ -1,0 +1,65 @@
+# Ce qu’on n’a pas brûlé
+
+Quarante-six planches d’après les lettres et les documents de Jean Ramière de Fortanier (1907–1940).
+Chaque phrase entre guillemets est recopiée mot pour mot des archives ; sous chaque planche, ses sources case par case. Les dessins ont été faits avec des outils d’intelligence artificielle : ils inventent les décors, les visages et les gestes, et ont été vérifiés date par date.
+
+![Ce qu’on n’a pas brûlé · Couverture](https://jean.ramiere.fr/bd-img/couverture-700-266458ddec.jpg)
+
+[L’album complet en PDF](https://jean.ramiere.fr/bd/Ce_qu_on_n_a_pas_brule-BD-Jean_Ramiere_de_Fortanier.pdf) : 52 pages, 23,9 Mo.
+
+- [Couverture](https://jean.ramiere.fr/bd/couverture.md)
+- [Le mur de papiers](https://jean.ramiere.fr/bd/garde-avant.md)
+- [Planche 1 · Je suis seul](https://jean.ramiere.fr/bd/01.md)
+- [Planche 2 · L’héritage et les vieilles pierres](https://jean.ramiere.fr/bd/02.md)
+- [Planche 3 · L’engagement royaliste](https://jean.ramiere.fr/bd/03.md)
+- [Planche 4 · Avocat et ami](https://jean.ramiere.fr/bd/04.md)
+- [Planche 5 · Brûler mes lettres ?](https://jean.ramiere.fr/bd/05.md)
+- [Planche 6 · Le parc, la table et le Lauragais](https://jean.ramiere.fr/bd/06.md)
+- [Planche 7 · La toge ou l’épée](https://jean.ramiere.fr/bd/07.md)
+- [Planche 8 · « Beaucoup plus de silence »](https://jean.ramiere.fr/bd/08.md)
+- [Planche 9 · Quarante francs dans le ciel](https://jean.ramiere.fr/bd/09.md)
+- [Planche 10 · Bienvenue à la popote](https://jean.ramiere.fr/bd/10.md)
+- [Planche 11 · Premiers portraits et chasse à courre](https://jean.ramiere.fr/bd/11.md)
+- [Planche 12 · Bruxelles en civil](https://jean.ramiere.fr/bd/12.md)
+- [Planche 13 · La Sarre et les vœux de Beaumont](https://jean.ramiere.fr/bd/13.md)
+- [Planche 14 · L’archiviste et les bêtes formidables](https://jean.ramiere.fr/bd/14.md)
+- [Planche 15 · « — Détruis ce paragraphe — »](https://jean.ramiere.fr/bd/15.md)
+- [Planche 16 · Architecte à la frontière](https://jean.ramiere.fr/bd/16.md)
+- [Planche 17 · Le placard, l’ami et la mine](https://jean.ramiere.fr/bd/17.md)
+- [Planche 18 · Guy Busnel et le réveillon de Saint-Avold](https://jean.ramiere.fr/bd/18.md)
+- [Planche 19 · « Mes champs, mes livres »](https://jean.ramiere.fr/bd/19.md)
+- [Planche 20 · L’affiche arrachée](https://jean.ramiere.fr/bd/20.md)
+- [Planche 21 · Chenillettes et nouvelle garnison](https://jean.ramiere.fr/bd/21.md)
+- [Planche 22 · Lettres jamais envoyées](https://jean.ramiere.fr/bd/22.md)
+- [Planche 23 · L’annonce des fiançailles](https://jean.ramiere.fr/bd/23.md)
+- [Planche 24 · Sabine](https://jean.ramiere.fr/bd/24.md)
+- [Planche 25 · La table de Toul](https://jean.ramiere.fr/bd/25.md)
+- [Planche 26 · L’alerte de Munich](https://jean.ramiere.fr/bd/26.md)
+- [Planche 27 · Permission et croquis du salon](https://jean.ramiere.fr/bd/27.md)
+- [Planche 28 · Le fils, la thèse et les arbres](https://jean.ramiere.fr/bd/28.md)
+- [Planche 29 · « En qui je souhaite que vous me retrouviez »](https://jean.ramiere.fr/bd/29.md)
+- [Planche 30 · Un flambeau qui ne s’éteindra pas](https://jean.ramiere.fr/bd/30.md)
+- [Planche 31 · La guerre totale](https://jean.ramiere.fr/bd/31.md)
+- [Planche 32 · Mai 1940](https://jean.ramiere.fr/bd/32.md)
+- [Planche 33 · Vadenay et la route de Châlons](https://jean.ramiere.fr/bd/33.md)
+- [Planche 34 · Les gants blancs sous la pluie](https://jean.ramiere.fr/bd/34.md)
+- [Planche 35 · Le talus et la route](https://jean.ramiere.fr/bd/35.md)
+- [Planche 36 · La fiche au crayon bleu](https://jean.ramiere.fr/bd/36.md)
+- [Planche 37 · « C’est terrible pour un chef de ne pas savoir »](https://jean.ramiere.fr/bd/37.md)
+- [Planche 38 · Sompuis, tombe n° 2](https://jean.ramiere.fr/bd/38.md)
+- [Planche 39 · L’enquête entre les camps](https://jean.ramiere.fr/bd/39.md)
+- [Planche 40 · L’alliance et la vareuse](https://jean.ramiere.fr/bd/40.md)
+- [Planche 41 · Le retour à Castelnaudary](https://jean.ramiere.fr/bd/41.md)
+- [Planche 42 · Le cor et la lettre](https://jean.ramiere.fr/bd/42.md)
+- [Planche 43 · Le berceau et la fidélité](https://jean.ramiere.fr/bd/43.md)
+- [Planche 44 · Le manuscrit des Bernuy](https://jean.ramiere.fr/bd/44.md)
+- [Planche 45 · « Je n’ai pas connu mon père »](https://jean.ramiere.fr/bd/45.md)
+- [Planche 46 · La quatrième main, c’est toi](https://jean.ramiere.fr/bd/46.md)
+- [D’où vient chaque planche](https://jean.ramiere.fr/bd/sources.md)
+- [Pour s’y retrouver](https://jean.ramiere.fr/bd/reperes.md)
+- [Les personnages](https://jean.ramiere.fr/bd/garde-arriere.md)
+- [Quatrième de couverture](https://jean.ramiere.fr/bd/dos.md)
+
+---
+
+Page : https://jean.ramiere.fr/bd/

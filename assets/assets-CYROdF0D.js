@@ -1,0 +1,1 @@
+import{v as a}from"./versions-C_bE9tyC.js";import{c as s}from"./core-CMIPo3U9.js";s(a.scanV);function c(o){const n=encodeURIComponent(o),t=a.livreData?.[o];return t?`/livre-data/${n}-${t}.json`:`/livre-data/${n}.json`}function i(o){const n=encodeURIComponent(o);return`/doc-data/${a.docData}/${n}.json`}export{i as d,c as l};

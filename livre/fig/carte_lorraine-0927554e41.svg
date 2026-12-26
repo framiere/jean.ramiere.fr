@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="350" viewBox="0 0 560 350">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c2d2d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2b4c6f"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="559" height="349" fill="#fbfaf7" stroke="#b8b2a6" stroke-width="1"/>
+  <path d="M 164.7,28.0 L 227.9,48.8 L 267.2,93.0 L 287.7,124.3 L 327.0,119.1 L 356.0,139.9 L 412.3,134.7 L 463.5,158.1 L 514.8,176.3 L 514.8,-11.0 L 164.7,-11.0 Z" fill="#efeae1" stroke="none"/>
+  <path d="M 164.7,28.0 L 227.9,48.8 L 267.2,93.0 L 287.7,124.3 L 327.0,119.1 L 356.0,139.9 L 412.3,134.7 L 463.5,158.1 L 514.8,176.3" fill="none" stroke="#7c2d2d" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <path d="M 195.5,327.2 L 146.0,259.6 L 173.3,243.9 L 175.0,197.1 L 195.5,139.9 L 193.8,77.4 L 226.2,41.0" fill="none" stroke="#9db9cc" stroke-width="1.2"/>
+  <path d="M 344.0,243.9 L 350.9,184.1 L 347.4,142.5 L 333.8,111.3 L 292.8,87.8 L 267.2,41.0" fill="none" stroke="#9db9cc" stroke-width="1.1"/>
+  <text x="328.7" y="77.4" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-style="italic" fill="#6b5c4d" text-anchor="middle">SARRE</text>
+  <text x="328.7" y="88.4" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#7c6c5d" text-anchor="middle">(plébiscite, janv. 1935)</text>
+  <text x="441.4" y="72.2" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#6b5c4d" text-anchor="middle" letter-spacing="1.5">ALLEMAGNE</text>
+  <circle cx="285.6" cy="144.0" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="275.6" y="146.0" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="end">Saint-Avold</text>
+  <text x="275.6" y="156.5" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="end">16e BCP (1933–1936)</text>
+  <circle cx="146.3" cy="255.7" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="138.3" y="251.7" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="end">Toul</text>
+  <text x="138.3" y="262.2" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="end">garnison &amp; ménage (1937–1939)</text>
+  <circle cx="196.2" cy="251.2" r="3.4" fill="#7c2d2d" stroke="#fbfaf7" stroke-width="0.9"/>
+  <text x="205.2" y="255.2" font-family="Libertinus Serif, Georgia, serif" font-size="10.5" font-weight="bold" fill="#222" text-anchor="start">Nancy</text>
+  <text x="205.2" y="265.7" font-family="Libertinus Serif, Georgia, serif" font-size="8.2" font-style="italic" fill="#555" text-anchor="start">Camelots (1935) · naissance d’Arnaud (1939)</text>
+  <circle cx="194.8" cy="140.1" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="186.8" y="144.1" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="end">Metz</text>
+  <circle cx="318.4" cy="122.2" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="302.4" y="110.2" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="end">Forbach</text>
+  <text x="302.4" y="119.7" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="end">1re demi-brigade</text>
+  <circle cx="297.6" cy="138.3" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="301.6" y="172.3" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Hombourg-Haut</text>
+  <text x="301.6" y="181.8" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">congrès A.F. (1935)</text>
+  <circle cx="336.0" cy="135.7" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="347.0" y="120.7" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Rouhling</text>
+  <text x="347.0" y="130.2" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">manœuvres (1935)</text>
+  <circle cx="408.1" cy="157.6" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="416.1" y="161.6" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Bitche</text>
+  <text x="416.1" y="171.1" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">H. de La Rocque (1934)</text>
+  <circle cx="350.3" cy="166.7" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="360.3" y="181.7" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Herbitzheim</text>
+  <text x="360.3" y="191.2" font-family="Libertinus Serif, Georgia, serif" font-size="7.8" font-style="italic" fill="#666" text-anchor="start">alerte de Munich (sept.–oct. 1938)</text>
+  <circle cx="335.0" cy="110.2" r="2.3" fill="#444" stroke="#fbfaf7" stroke-width="0.7"/>
+  <text x="344.0" y="104.2" font-family="Libertinus Serif, Georgia, serif" font-size="9.2" fill="#333" text-anchor="start">Sarrebruck</text>
+  <text x="16" y="22" font-family="Libertinus Serif, Georgia, serif" font-size="11.5" font-weight="bold" fill="#222">LA LORRAINE DES GARNISONS ET LA FRONTIÈRE (1933–1939)</text>
+  <g transform="translate(536,34)" font-family="Libertinus Serif, Georgia, serif" fill="#4a4640">
+    <line x1="0" y1="16" x2="0" y2="-10" stroke="#4a4640" stroke-width="1"/>
+    <polygon points="0,-13 -3.5,-4 0,-6.5 3.5,-4" fill="#4a4640"/>
+    <text x="0" y="-16" text-anchor="middle" font-size="9" font-weight="bold">N</text>
+  </g>
+  <g font-family="Libertinus Serif, Georgia, serif" font-size="9" fill="#4a4640">
+    <line x1="18.0" y1="332.0" x2="111.5" y2="332.0" stroke="#4a4640" stroke-width="1.3"/>
+    <line x1="18.0" y1="329.0" x2="18.0" y2="335.0" stroke="#4a4640" stroke-width="1.1"/>
+    <line x1="64.7" y1="330.0" x2="64.7" y2="334.0" stroke="#4a4640" stroke-width="0.9"/>
+    <line x1="111.5" y1="329.0" x2="111.5" y2="335.0" stroke="#4a4640" stroke-width="1.1"/>
+    <text x="18.0" y="327.0" text-anchor="middle">0</text>
+    <text x="111.5" y="327.0" text-anchor="middle">40 km</text>
+  </g>
+</svg>
